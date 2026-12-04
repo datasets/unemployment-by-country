@@ -23,7 +23,7 @@ Three tables. All values are percentages.
 - `unemployment_rate_pct`: the unemployed as a percentage of the labour force.
 - `basis`: `observed` (ILO flags the value R, "Real value": national survey data), `estimate` (no ILO flag: model-based or imputed) or `projection` (2025 to 2027).
 
-`data/labour-force-participation-rate.csv`: one row per area, year, sex and age group (122,256 rows). Same columns, with `participation_rate_pct` (the labour force as a percentage of the working-age population) and age groups `15+`, `15-24`, `25+` and `15-64`. ILO flags observed values only on this indicator's `AGE_AGGREGATE` series (15+ and the 10-year bands 15-24, 25-54, 55-64, 65+), which are in the archived source file but not in this CSV, so here `basis` is `estimate` or `projection`.
+`data/labour-force-participation-rate.csv`: one row per area, year, sex and age group (122,256 rows). Same columns, with `participation_rate_pct` (the labour force as a percentage of the working-age population) and age groups `15+`, `15-24`, `25+` and `15-64`. ILO flags observed values only on this indicator's `AGE_AGGREGATE` series (15+ and the age bands 15-24, 25-54, 55-64, 65+), which are in the archived source file but not in this CSV, so here `basis` is `estimate` or `projection`.
 
 `data/latest.csv`: one row per area (271 rows: 184 countries and 87 aggregates) for 2024, the last year with national data, with unemployment (total, female, male, youth 15-24) and participation (total, female, male) side by side. Handy for a first look or a map; the modelled-estimates caveat above applies to any country comparison.
 
