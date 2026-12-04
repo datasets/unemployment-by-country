@@ -493,7 +493,7 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": -10,
+            "dy": 16,
             "dx": 0,
             "textAnchor": "end"
           },
@@ -509,7 +509,7 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": -10,
+            "dy": 16,
             "dx": 0,
             "textAnchor": "end"
           }
