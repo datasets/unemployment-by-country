@@ -1,0 +1,53 @@
+# Refreshes the ILO modelled estimates of unemployment and labour force participation from
+# ILOSTAT's keyless bulk download (rplumber.ilo.org) and rebuilds data/*.csv.
+# ILO publishes new ILOEST editions periodically (the edition is
+# named in the indicator label, e.g. "Nov. 2025") and may revise within an
+# edition, so this runs monthly (6th, UTC) and commits only when the data
+# changed. A new edition also opens an issue: README, FACT.md and the
+# datapackage.json description, version and view text name a specific
+# edition and need a human pass.
+name: update
+on:
+  schedule:
+    - cron: "23 6 6 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Record the current edition
+        id: before
+        run: echo "edition=$(node -p 'require("./archive/sources.json").edition')" >> "$GITHUB_OUTPUT"
+      - name: Fetch the latest ILOSTAT files
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: Commit if the data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ steps.before.outputs.edition }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "ILO data unchanged; nothing to commit"
+            exit 0
+          fi
+          after=$(node -p 'require("./archive/sources.json").edition')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/ archive/
+          git commit -m "Update unemployment and participation rates from ILOSTAT (ILO modelled estimates, $after)"
+          git push
+          if [ "$after" != "$BEFORE" ]; then
+            gh issue create --title "New ILO modelled estimates edition: $after replaces $BEFORE" \
+              --body "The refresh job rebuilt data/ from the $after edition. Update README.md (edition, years, What stands out), FACT.md (rerun its command), archive/PROVENANCE.md and the datapackage.json description, version and view text, then run the dataset check."
+          fi

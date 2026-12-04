@@ -1,0 +1,670 @@
+{
+  "name": "unemployment-by-country",
+  "title": "Unemployment Rate by Country",
+  "description": "How many people are out of work in every country, by sex and for young people, and how many are in the labour force, every year since 1991. Worldwide unemployment was 4.9% in 2024; for under-25s it was 12%.",
+  "status": "monitored",
+  "version": "2025.11.0",
+  "keywords": [
+    "unemployment rate by country",
+    "youth unemployment",
+    "labour force participation rate",
+    "female labour force participation",
+    "jobless rate",
+    "unemployment by sex",
+    "global unemployment",
+    "ILO modelled estimates",
+    "ILOSTAT"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "ILO Rights and permissions, Data: \"As of 3 May 2023, databases and datasets together with the accompanying referential metadata are covered by the Creative Commons CC BY 4.0 licence.\" (Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/). Attribution: International Labour Organization, ILO Modelled Estimates (ILOEST), Nov. 2025 edition, ILOSTAT.",
+      "path": "https://www.ilo.org/rights-and-permissions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ILOSTAT bulk download: Unemployment rate by sex and age -- ILO modelled estimates, Nov. 2025 (%), UNE_2EAP_SEX_AGE_RT_A (CSV)",
+      "path": "https://rplumber.ilo.org/data/indicator?id=UNE_2EAP_SEX_AGE_RT_A&format=.csv.gz"
+    },
+    {
+      "title": "ILOSTAT bulk download: Labour force participation rate by sex and age -- ILO modelled estimates, Nov. 2025 (%), EAP_2WAP_SEX_AGE_RT_A (CSV)",
+      "path": "https://rplumber.ilo.org/data/indicator?id=EAP_2WAP_SEX_AGE_RT_A&format=.csv.gz"
+    },
+    {
+      "title": "ILOSTAT SDMX dataflow DF_UNE_2EAP_SEX_AGE_RT (definition and caveats)",
+      "path": "https://sdmx.ilo.org/rest/dataflow/ILO/DF_UNE_2EAP_SEX_AGE_RT?detail=full"
+    },
+    {
+      "title": "ILOSTAT SDMX dataflow DF_EAP_2WAP_SEX_AGE_RT (definition and caveats)",
+      "path": "https://sdmx.ilo.org/rest/dataflow/ILO/DF_EAP_2WAP_SEX_AGE_RT?detail=full"
+    },
+    {
+      "title": "ILO Modelled Estimates (ILOEST) database description",
+      "path": "https://ilostat.ilo.org/databases/iloest/description/"
+    },
+    {
+      "title": "ILO Rights and permissions (terms)",
+      "path": "https://www.ilo.org/rights-and-permissions"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "path": "data/unemployment-rate.csv",
+      "name": "unemployment-rate",
+      "title": "Unemployment rate by area, year, sex and age group",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "ILOSTAT area code: ISO 3166-1 alpha-3 for countries and territories; ILO codes X01-XA1 for aggregates (X01 = World)."
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Area name as ILOSTAT gives it, e.g. \"Korea, Republic of\" or \"Africa: Low income\"."
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "country (country or territory); world; world_income_group (World Bank income groups as ILO uses them); region (ILO geographic region or subregion); region_income_group (a region split by income group); other_grouping (EU, G7, G20, BRICS, ASEAN, APEC, MENA, Arab League, CARICOM and 'World excluding ...' aggregates). Filter to country before counting or ranking countries; aggregates overlap.",
+            "constraints": {
+              "enum": [
+                "country",
+                "world",
+                "world_income_group",
+                "region",
+                "region_income_group",
+                "other_grouping"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year. 1991 to 2027; years after 2024 are projections (see basis).",
+            "constraints": {
+              "minimum": 1991,
+              "maximum": 2027
+            }
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "total (both sexes), female or male.",
+            "constraints": {
+              "enum": [
+                "total",
+                "female",
+                "male"
+              ]
+            }
+          },
+          {
+            "name": "age_group",
+            "type": "string",
+            "description": "15+ (all working-age people, the headline rate), 15-24 (youth) or 25+ (adults).",
+            "constraints": {
+              "enum": [
+                "15+",
+                "15-24",
+                "25+"
+              ]
+            }
+          },
+          {
+            "name": "unemployment_rate_pct",
+            "type": "number",
+            "description": "Unemployed people as a percentage of the labour force (the employed plus the unemployed), 13th ICLS definition.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "observed: ILO flags the value R (real value, from national survey data); estimate: no ILO flag, so model-based or imputed (ILO does not say which; in the participation table ILO attaches R only to its 10-year age bands, which are not published here, so every pre-2025 value there reads estimate); projection: after 2024, the last year with any R flag in the source (our inference, not an ILO label).",
+            "constraints": {
+              "enum": [
+                "observed",
+                "estimate",
+                "projection"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "area_code",
+          "year",
+          "sex",
+          "age_group"
+        ]
+      }
+    },
+    {
+      "path": "data/labour-force-participation-rate.csv",
+      "name": "labour-force-participation-rate",
+      "title": "Labour force participation rate by area, year, sex and age group",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "ILOSTAT area code: ISO 3166-1 alpha-3 for countries and territories; ILO codes X01-XA1 for aggregates (X01 = World)."
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Area name as ILOSTAT gives it, e.g. \"Korea, Republic of\" or \"Africa: Low income\"."
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "country (country or territory); world; world_income_group (World Bank income groups as ILO uses them); region (ILO geographic region or subregion); region_income_group (a region split by income group); other_grouping (EU, G7, G20, BRICS, ASEAN, APEC, MENA, Arab League, CARICOM and 'World excluding ...' aggregates). Filter to country before counting or ranking countries; aggregates overlap.",
+            "constraints": {
+              "enum": [
+                "country",
+                "world",
+                "world_income_group",
+                "region",
+                "region_income_group",
+                "other_grouping"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year. 1991 to 2027; years after 2024 are projections (see basis).",
+            "constraints": {
+              "minimum": 1991,
+              "maximum": 2027
+            }
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "total (both sexes), female or male.",
+            "constraints": {
+              "enum": [
+                "total",
+                "female",
+                "male"
+              ]
+            }
+          },
+          {
+            "name": "age_group",
+            "type": "string",
+            "description": "15+ (all working-age people, the headline rate), 15-64, 15-24 (youth) or 25+.",
+            "constraints": {
+              "enum": [
+                "15+",
+                "15-24",
+                "25+",
+                "15-64"
+              ]
+            }
+          },
+          {
+            "name": "participation_rate_pct",
+            "type": "number",
+            "description": "Labour force (employed plus unemployed) as a percentage of the working-age population in the age group.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "observed: ILO flags the value R (real value, from national survey data); estimate: no ILO flag, so model-based or imputed (ILO does not say which; in the participation table ILO attaches R only to its 10-year age bands, which are not published here, so every pre-2025 value there reads estimate); projection: after 2024, the last year with any R flag in the source (our inference, not an ILO label).",
+            "constraints": {
+              "enum": [
+                "observed",
+                "estimate",
+                "projection"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "area_code",
+          "year",
+          "sex",
+          "age_group"
+        ]
+      }
+    },
+    {
+      "path": "data/latest.csv",
+      "name": "latest",
+      "title": "Latest year with national data (2024) by area, one row each",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "ILOSTAT area code: ISO 3166-1 alpha-3 for countries and territories; ILO codes X01-XA1 for aggregates (X01 = World)."
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Area name as ILOSTAT gives it, e.g. \"Korea, Republic of\" or \"Africa: Low income\"."
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "country (country or territory); world; world_income_group (World Bank income groups as ILO uses them); region (ILO geographic region or subregion); region_income_group (a region split by income group); other_grouping (EU, G7, G20, BRICS, ASEAN, APEC, MENA, Arab League, CARICOM and 'World excluding ...' aggregates). Filter to country before counting or ranking countries; aggregates overlap.",
+            "constraints": {
+              "enum": [
+                "country",
+                "world",
+                "world_income_group",
+                "region",
+                "region_income_group",
+                "other_grouping"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "2024, the last year in which ILO flags any national observation. Areas with no 2024 estimate (Lebanon, the occupied Palestinian territory, Sudan, South Sudan, Ukraine and aggregates containing none) have no row."
+          },
+          {
+            "name": "unemployment_total_pct",
+            "type": "number",
+            "description": "Unemployment rate, both sexes, age 15+.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "unemployment_female_pct",
+            "type": "number",
+            "description": "Unemployment rate, women, age 15+.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "unemployment_male_pct",
+            "type": "number",
+            "description": "Unemployment rate, men, age 15+.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "unemployment_youth_15_24_pct",
+            "type": "number",
+            "description": "Unemployment rate, both sexes, age 15-24.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "participation_total_pct",
+            "type": "number",
+            "description": "Labour force participation rate, both sexes, age 15+.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "participation_female_pct",
+            "type": "number",
+            "description": "Labour force participation rate, women, age 15+.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "participation_male_pct",
+            "type": "number",
+            "description": "Labour force participation rate, men, age 15+.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ],
+        "primaryKey": [
+          "area_code"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "youth-vs-adults",
+      "title": "World unemployment: young people and adults, 1991 to 2024",
+      "description": "Worldwide, young people (15-24) are more than three times as likely to be unemployed as adults 25 and over: 12.3% against 3.6% in 2024, a gap that has barely moved since 1991 (10.2% against 3.4%). The pandemic pushed youth unemployment to 15.4% in 2020.",
+      "resourceName": "unemployment-rate",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 48,
+        "x": {
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            18
+          ],
+          "label": "Unemployment rate (%)"
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "year": 2020
+              }
+            ],
+            "x": "year",
+            "stroke": "#9ca3af",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "unemployment_rate_pct",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "filter": [
+              {
+                "field": "area_code",
+                "eq": "X01"
+              },
+              {
+                "field": "sex",
+                "eq": "total"
+              },
+              {
+                "field": "age_group",
+                "eq": "15-24"
+              },
+              {
+                "field": "year",
+                "lte": 2024
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "unemployment_rate_pct",
+            "stroke": "#8b929d",
+            "filter": [
+              {
+                "field": "area_code",
+                "eq": "X01"
+              },
+              {
+                "field": "sex",
+                "eq": "total"
+              },
+              {
+                "field": "age_group",
+                "eq": "25+"
+              },
+              {
+                "field": "year",
+                "lte": 2024
+              }
+            ],
+            "sort": "year"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "unemployment_rate_pct",
+            "stroke": "#111827",
+            "filter": [
+              {
+                "field": "area_code",
+                "eq": "X01"
+              },
+              {
+                "field": "sex",
+                "eq": "total"
+              },
+              {
+                "field": "age_group",
+                "eq": "15-24"
+              },
+              {
+                "field": "year",
+                "lte": 2024
+              }
+            ],
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2020,
+                "v": 15.4,
+                "label": "2020: 15.4%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -8,
+            "dx": -4,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 12.3,
+                "label": "Aged 15-24: 12.3%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -10,
+            "dx": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 3.6,
+                "label": "Aged 25+: 3.6%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -10,
+            "dx": 0,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    },
+    {
+      "name": "participation-by-sex",
+      "title": "World labour force participation: women and men, 1991 to 2024",
+      "description": "Worldwide, 48.9% of women of working age are in the labour force, against 73.1% of men: a gap of 24 points, down from 29 in 1991. Participation fell for both sexes, men's by about 7 points and women's by 2, and the pandemic took both down in 2020.",
+      "resourceName": "labour-force-participation-rate",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 48,
+        "x": {
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            40,
+            85
+          ],
+          "label": "Participation rate (%)"
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "year": 2020
+              }
+            ],
+            "x": "year",
+            "stroke": "#9ca3af",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "participation_rate_pct",
+            "stroke": "#8b929d",
+            "filter": [
+              {
+                "field": "area_code",
+                "eq": "X01"
+              },
+              {
+                "field": "sex",
+                "eq": "male"
+              },
+              {
+                "field": "age_group",
+                "eq": "15+"
+              },
+              {
+                "field": "year",
+                "lte": 2024
+              }
+            ],
+            "sort": "year"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "participation_rate_pct",
+            "stroke": "#111827",
+            "filter": [
+              {
+                "field": "area_code",
+                "eq": "X01"
+              },
+              {
+                "field": "sex",
+                "eq": "female"
+              },
+              {
+                "field": "age_group",
+                "eq": "15+"
+              },
+              {
+                "field": "year",
+                "lte": 2024
+              }
+            ],
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1991,
+                "v": 79.9,
+                "label": "Men 1991: 79.9%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -8,
+            "dx": 0,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 73.1,
+                "label": "Men 2024: 73.1%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -8,
+            "dx": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1991,
+                "v": 51.2,
+                "label": "Women 1991: 51.2%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -8,
+            "dx": 0,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 48.9,
+                "label": "Women 2024: 48.9%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -8,
+            "dx": 0,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}
