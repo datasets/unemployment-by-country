@@ -1,7 +1,7 @@
 {
   "name": "unemployment-by-country",
   "title": "Unemployment Rate by Country",
-  "description": "How many people are out of work in every country, by sex and for young people, and how many are in the labour force, every year since 1991. Worldwide unemployment was 4.9% in 2024; for under-25s it was 12%.",
+  "description": "How many people are out of work in almost every country, by sex and for young people, and how many are in the labour force, every year since 1991. Worldwide unemployment was 4.9% in 2024; for under-25s it was 12%.",
   "status": "monitored",
   "version": "2025.11.0",
   "keywords": [
@@ -132,7 +132,7 @@
           {
             "name": "basis",
             "type": "string",
-            "description": "observed: ILO flags the value R (real value, from national survey data); estimate: no ILO flag, so model-based or imputed (ILO does not say which; in the participation table ILO attaches R only to its 10-year age bands, which are not published here, so every pre-2025 value there reads estimate); projection: after 2024, the last year with any R flag in the source (our inference, not an ILO label).",
+            "description": "observed: ILO flags the value R (real value, from national survey data); estimate: no ILO flag, so model-based or imputed (ILO does not say which; in the participation table ILO attaches R only to its AGE_AGGREGATE series, which are not published here, so every pre-2025 value there reads estimate); projection: after 2024, the last year with any R flag in the source (our inference, not an ILO label).",
             "constraints": {
               "enum": [
                 "observed",
@@ -229,7 +229,7 @@
           {
             "name": "basis",
             "type": "string",
-            "description": "observed: ILO flags the value R (real value, from national survey data); estimate: no ILO flag, so model-based or imputed (ILO does not say which; in the participation table ILO attaches R only to its 10-year age bands, which are not published here, so every pre-2025 value there reads estimate); projection: after 2024, the last year with any R flag in the source (our inference, not an ILO label).",
+            "description": "observed: ILO flags the value R (real value, from national survey data); estimate: no ILO flag, so model-based or imputed (ILO does not say which; in the participation table ILO attaches R only to its AGE_AGGREGATE series, which are not published here, so every pre-2025 value there reads estimate); projection: after 2024, the last year with any R flag in the source (our inference, not an ILO label).",
             "constraints": {
               "enum": [
                 "observed",
@@ -359,7 +359,7 @@
     {
       "name": "youth-vs-adults",
       "title": "World unemployment: young people and adults, 1991 to 2024",
-      "description": "Worldwide, young people (15-24) are more than three times as likely to be unemployed as adults 25 and over: 12.3% against 3.6% in 2024, a gap that has barely moved since 1991 (10.2% against 3.4%). The pandemic pushed youth unemployment to 15.4% in 2020.",
+      "description": "Worldwide, the unemployment rate for young people (15-24) is more than three times that for adults 25 and over: 12.3% against 3.6% in 2024, up from 10.2% against 3.4% in 1991. The pandemic pushed the youth rate to 15.4% in 2020.",
       "resourceName": "unemployment-rate",
       "specType": "plot",
       "spec": {
