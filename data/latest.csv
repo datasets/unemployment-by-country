@@ -1,272 +1,264 @@
 area_code,area,area_type,year,unemployment_total_pct,unemployment_female_pct,unemployment_male_pct,unemployment_youth_15_24_pct,participation_total_pct,participation_female_pct,participation_male_pct
-AFG,Afghanistan,country,2024,13.687,26.081,12.779,17.235,37.547,5.123,69.954
-AGO,Angola,country,2024,14.02,14.305,13.742,26.74,74.881,72.359,77.522
-ALB,Albania,country,2024,10.689,10.977,10.44,25.582,64.006,58.154,70.121
-ARE,United Arab Emirates,country,2024,2.16,4.345,1.528,6.425,78.484,52.519,91.578
-ARG,Argentina,country,2024,7.15,7.912,6.576,19.228,61.862,52.281,71.769
-ARM,Armenia,country,2024,12.405,13.154,11.734,26.659,59.917,51.586,70.048
-AUS,Australia,country,2024,3.942,3.827,4.046,9.408,66.719,62.647,70.918
-AUT,Austria,country,2024,5.2,4.719,5.623,10.428,60.507,55.408,65.842
-AZE,Azerbaijan,country,2024,5.648,6.511,4.788,13.544,63.901,61.35,66.664
-BDI,Burundi,country,2024,0.915,0.816,1.02,1.695,78.492,79.728,77.215
-BEL,Belgium,country,2024,5.7,5.276,6.072,17.343,54.538,49.97,59.298
-BEN,Benin,country,2024,1.637,1.446,1.824,3.089,76.27,74.985,77.568
-BFA,Burkina Faso,country,2024,3.441,4.416,2.592,6.525,70.062,64.113,76.222
-BGD,Bangladesh,country,2024,3.635,3.445,3.733,9.097,58.903,38.708,80.592
-BGR,Bulgaria,country,2024,4.2,3.932,4.436,12.493,56.275,50.487,62.575
-BHR,Bahrain,country,2024,1.084,3.67,0.385,5.469,70.569,42.406,86.006
-BHS,Bahamas,country,2024,9.049,8.586,9.525,18.291,73.999,70.973,77.393
-BIH,Bosnia and Herzegovina,country,2024,10.69,12.812,9.126,27.334,49.241,39.399,60.354
-BLR,Belarus,country,2024,3.458,2.771,4.122,10.538,63.256,57.229,70.43
-BLZ,Belize,country,2024,8.698,13.439,5.742,18.553,56.85,43.833,69.766
-BOL,"Bolivia, Plurinational State of",country,2024,3.274,3.678,2.924,5.17,78.33,72.389,84.324
-BRA,Brazil,country,2024,6.801,8.374,5.597,15.674,63.339,53.576,73.602
-BRB,Barbados,country,2024,6.448,6.802,6.097,18.049,64.975,61.371,68.984
-BRN,Brunei Darussalam,country,2024,5.18,5.216,5.157,17.872,64.509,54.71,73.057
-BTN,Bhutan,country,2024,3.282,4.127,2.713,17.934,64.9,56.636,71.975
-BWA,Botswana,country,2024,23.81,27.565,20.527,45.296,68.569,63.45,73.772
-CAF,Central African Republic,country,2024,6.253,7.025,5.524,9.991,73.421,65.544,82.803
-CAN,Canada,country,2024,6.351,6.011,6.656,13.276,64.739,60.415,69.169
-CHA,Channel Islands,country,2024,6.031,6.215,5.885,13.699,56.728,49.628,64.019
-CHE,Switzerland,country,2024,4.343,4.56,4.149,8.238,67.103,62.53,71.789
-CHL,Chile,country,2024,8.718,9.506,8.127,20.988,62.295,52.784,72.019
-CHN,China,country,2024,4.59,3.99,5.088,15.044,64.91,59.448,70.267
-CIV,Côte d'Ivoire,country,2024,2.273,2.532,2.075,4.249,67.108,59.465,74.421
-CMR,Cameroon,country,2024,3.603,4.178,3.15,6.618,65.528,57.104,74.14
-COD,"Congo, Democratic Republic of the",country,2024,4.421,3.591,5.212,7.951,64.411,61.886,67.021
-COG,Congo,country,2024,19.895,21.25,18.611,40.581,67.847,65.604,70.117
-COL,Colombia,country,2024,9.619,11.908,7.989,19.411,63.528,51.719,75.862
-COM,Comoros,country,2024,3.815,4.466,3.333,8.814,55.387,47.126,63.633
-CPV,Cape Verde,country,2024,11.883,11.319,12.319,28.1,57.034,50.429,63.458
-CRI,Costa Rica,country,2024,6.936,7.779,6.359,20.481,57.687,45.982,69.857
-CUB,Cuba,country,2024,1.755,1.885,1.672,4.283,52.635,40.393,65.418
-CYP,Cyprus,country,2024,4.9,5.176,4.669,12.857,67.189,61.408,72.933
-CZE,Czechia,country,2024,2.6,2.981,2.286,9.2,60.624,53.656,67.887
-DEU,Germany,country,2024,3.4,3.13,3.635,6.604,60.921,55.622,66.422
-DJI,Djibouti,country,2024,26.007,35.537,21.769,76.494,31.773,19.235,44.745
-DNK,Denmark,country,2024,5.358,5.533,5.2,11.786,65.045,60.902,69.289
-DOM,Dominican Republic,country,2024,5.312,8.215,3.227,12.872,64.648,53.266,76.371
-DZA,Algeria,country,2024,11.655,21.056,9.725,29.884,41.161,14.306,66.979
-ECU,Ecuador,country,2024,3.453,4.36,2.822,8.574,64.54,52.394,76.948
-EGY,Egypt,country,2024,6.817,15.282,4.615,17.291,44.596,18.468,70.559
-ERI,Eritrea,country,2024,5.947,6.714,5.247,10.056,78.338,72.854,84.123
-ESH,Western Sahara,country,2024,9.221,15.489,7.299,24.615,57.651,30.999,78.301
-ESP,Spain,country,2024,11.4,12.724,10.219,26.631,57.843,53.195,62.732
-EST,Estonia,country,2024,7.6,7.549,7.65,19.256,65.449,61.258,70.208
-ETH,Ethiopia,country,2024,3.357,4.649,2.381,5.449,68.466,58.391,78.722
-FIN,Finland,country,2024,8.4,7.573,9.168,18.68,59.853,56.668,63.151
-FJI,Fiji,country,2024,5.361,7.055,4.48,15.133,57.219,38.501,76.578
-FRA,France,country,2024,7.4,7.244,7.546,18.603,55.663,51.773,59.896
-GAB,Gabon,country,2024,20.091,28.652,14.409,36.283,51.315,41.808,60.438
-GBR,United Kingdom of Great Britain and Northern Ireland,country,2024,4.361,4.135,4.568,14.316,61.556,57.489,65.819
-GEO,Georgia,country,2024,11.557,10.187,12.83,29.863,64.345,56.673,73.604
-GHA,Ghana,country,2024,2.82,3.11,2.557,5.347,59.056,55.733,62.438
-GIN,Guinea,country,2024,5.132,5.203,5.081,7.068,52.792,42.882,63.261
-GMB,Gambia,country,2024,6.48,5.78,7.139,10.83,47.507,45.428,49.643
-GNB,Guinea-Bissau,country,2024,2.647,1.83,3.392,2.826,64.751,60.17,69.584
-GNQ,Equatorial Guinea,country,2024,8.293,9.352,7.588,15.556,60.908,53.044,67.585
-GRC,Greece,country,2024,10.02,12.641,7.896,22.375,52.333,45.027,60.253
-GTM,Guatemala,country,2024,2.613,3.322,2.268,4.624,59.704,38.42,81.799
-GUM,Guam,country,2024,5.252,4.978,5.477,12.876,62.266,56.468,67.989
-GUY,Guyana,country,2024,11.874,13.229,10.773,24.742,55.138,47.381,63.597
-HKG,"Hong Kong, China",country,2024,2.988,2.37,3.636,9.507,56.838,52.256,62.585
-HND,Honduras,country,2024,4.91,6.5,4.053,8.301,56.594,39.617,73.589
-HRV,Croatia,country,2024,5,5,5,16.479,52.356,47.541,57.634
-HTI,Haiti,country,2024,14.609,17.815,11.83,36.758,63.968,58.321,69.83
-HUN,Hungary,country,2024,4.5,4.394,4.594,15.088,60.66,54.398,67.595
-IDN,Indonesia,country,2024,3.301,3.077,3.448,13.075,67.927,53.588,82.336
-IND,India,country,2024,4.173,4.088,4.207,15.746,55.639,32.415,77.594
-IRL,Ireland,country,2024,4.3,4.3,4.3,10.439,65.014,59.838,70.374
-IRN,"Iran, Islamic Republic of",country,2024,8.146,15.116,6.727,21.307,41.266,14.144,67.69
-IRQ,Iraq,country,2024,15.293,29.655,13.081,31.726,41.556,11.003,72.62
-ISL,Iceland,country,2024,3.6,3.326,3.83,8.78,75.153,70.252,79.832
-ISR,Israel,country,2024,3.595,3.411,3.766,6.163,65.494,62.196,68.898
-ITA,Italy,country,2024,6.5,7.304,5.903,20.246,49.588,41.03,58.664
-JAM,Jamaica,country,2024,3.151,4.089,2.348,10.383,69.443,62.913,76.208
-JOR,Jordan,country,2024,16.693,23.136,15.155,39.053,40.006,16.008,62.313
-JPN,Japan,country,2024,2.5,2.34,2.632,3.93,63.3,55.596,71.495
-KAZ,Kazakhstan,country,2024,4.833,5.47,4.236,3.816,70.587,65.291,76.388
-KEN,Kenya,country,2024,5.487,6.921,4.197,15.477,67.418,63.012,71.94
-KGZ,Kyrgyzstan,country,2024,3.491,4.185,3.035,8.42,57.475,44.256,71.5
-KHM,Cambodia,country,2024,0.254,0.206,0.298,0.704,82.373,77.299,87.842
-KOR,Republic of Korea,country,2024,2.784,2.822,2.754,6.434,64.465,56.826,72.181
-KWT,Kuwait,country,2024,2.151,6.084,0.937,15.145,73.559,47.336,88.737
-LAO,Lao People's Democratic Republic,country,2024,1.174,0.863,1.446,2.178,65.989,61.466,70.527
-LBR,Liberia,country,2024,2.914,2.243,3.521,2.218,76.611,72.021,81.301
-LBY,Libya,country,2024,19.085,25.373,15.843,50.586,48.266,33.28,62.86
-LCA,Saint Lucia,country,2024,10.199,11.172,9.364,21.294,68.23,61.885,74.81
-LKA,Sri Lanka,country,2024,4.239,6.807,2.952,19.062,48.6,30.998,67.937
-LSO,Lesotho,country,2024,16.34,18.572,14.589,24.743,57.421,48.457,67.173
-LTU,Lithuania,country,2024,6.851,6.38,7.305,13.688,63.104,57.86,69.138
-LUX,Luxembourg,country,2024,6.4,6.241,6.538,21.689,61.764,57.645,65.852
-LVA,Latvia,country,2024,6.9,5.797,7.996,13.614,60.838,55.516,67.242
-MAC,"Macau, China",country,2024,2.262,1.987,2.547,6.692,68.278,63.512,74.056
-MAR,Morocco,country,2024,9.103,10.76,8.625,22.372,44.129,19.827,68.291
-MDA,Republic of Moldova,country,2024,1.427,1.233,1.667,4.496,72.159,72.177,72.137
-MDG,Madagascar,country,2024,3.051,3.313,2.803,5.46,85.475,82.915,88.051
-MDV,Maldives,country,2024,4.278,3.637,4.469,14.809,63.204,40.455,75.968
-MEX,Mexico,country,2024,2.678,2.699,2.664,5.76,61.635,47.414,77.215
-MKD,North Macedonia,country,2024,12.265,10.98,13.219,28.656,52.202,42.884,62.244
-MLI,Mali,country,2024,2.924,3.067,2.832,3.841,67.173,53.093,81.045
-MLT,Malta,country,2024,3.1,2.984,3.183,9.119,64.164,55.894,71.824
-MMR,Myanmar,country,2024,2.887,3.529,2.5,9.967,55.129,40.959,69.714
-MNE,Montenegro,country,2024,13.206,14.216,12.326,23.952,58.234,51.429,65.813
-MNG,Mongolia,country,2024,5.158,4.329,5.808,11.542,60.312,52.1,68.818
-MOZ,Mozambique,country,2024,6.668,7.334,5.954,11.498,78.783,77.206,80.55
-MRT,Mauritania,country,2024,10.257,14.888,7.931,23.038,40.896,26.239,56.851
-MUS,Mauritius,country,2024,5.548,7.466,4.246,16.499,58.664,47.45,69.877
-MWI,Malawi,country,2024,5.051,5.995,4.165,6.889,62.926,58.534,67.689
-MYS,Malaysia,country,2024,3.846,4.027,3.739,12.25,66.107,51.617,79.181
-NAM,Namibia,country,2024,19.157,17.953,20.28,37.24,58.871,54.911,63.114
-NCL,New Caledonia,country,2024,10.991,11.698,10.381,31.829,56.883,51.608,62.395
-NER,Niger,country,2024,0.376,0.265,0.467,0.391,79.561,72.787,86.14
-NGA,Nigeria,country,2024,3.045,4.076,2.076,5.088,82.566,80.714,84.385
-NIC,Nicaragua,country,2024,4.98,5.085,4.91,9.581,66.033,51.082,81.873
-NLD,Netherlands,country,2024,3.7,3.861,3.556,8.778,67.462,62.882,72.151
-NOR,Norway,country,2024,4,3.789,4.188,12.131,65.834,62.292,69.345
-NPL,Nepal,country,2024,10.5,11.989,9.614,20.638,39.313,27.378,53.066
-NZL,New Zealand,country,2024,4.724,4.921,4.545,14.039,70.553,66.255,74.968
-OMN,Oman,country,2024,3.203,11.425,1.751,13.524,68.289,30.061,88.06
-PAK,Pakistan,country,2024,5.492,7.341,4.949,9.521,52.308,23.989,80.083
-PAN,Panama,country,2024,8.451,11.171,6.506,19.682,66.319,54.832,77.999
-PER,Peru,country,2024,5.199,6.124,4.437,9.704,72.808,64.939,80.88
-PHL,Philippines,country,2024,2.202,2.481,2.002,6.964,61.402,50.511,72.54
-PNG,Papua New Guinea,country,2024,2.625,2.139,3.067,3.782,51.96,50.697,53.163
-POL,Poland,country,2024,2.807,2.998,2.644,10.662,58.656,51.913,65.976
-PRI,Puerto Rico,country,2024,5.639,4.626,6.504,13.084,42.615,36.681,49.436
-PRK,"Korea, Democratic People's Republic of",country,2024,3.539,3.658,3.428,7.764,82.162,77.722,86.777
-PRT,Portugal,country,2024,6.5,6.903,6.102,21.766,58.443,54.888,62.434
-PRY,Paraguay,country,2024,5.686,7.371,4.458,13.393,70.27,58.944,81.715
-PYF,French Polynesia,country,2024,11.613,12.609,10.825,36.459,52.799,46.983,58.542
-QAT,Qatar,country,2024,0.13,0.38,0.076,0.573,87.22,61.78,95.769
-ROU,Romania,country,2024,5.4,5.057,5.652,23.63,51.461,41.904,61.846
-RUS,Russian Federation,country,2024,2.43,2.523,2.342,8.256,61.824,55.214,69.783
-RWA,Rwanda,country,2024,11.331,13.287,9.607,16.555,63.521,57.099,70.508
-SAU,Saudi Arabia,country,2024,3.518,10.862,1.836,11.502,65.201,33.305,83.521
-SEN,Senegal,country,2024,2.788,3.329,2.477,3.868,51.85,37.99,65.598
-SGP,Singapore,country,2024,2.737,2.696,2.769,6.329,69.202,63.136,74.861
-SLB,Solomon Islands,country,2024,1.444,1.504,1.389,2.936,84.276,82.328,86.158
-SLE,Sierra Leone,country,2024,3.103,2.104,4.053,3.492,53.584,51.815,55.384
-SLV,El Salvador,country,2024,3.261,3.635,2.985,7.507,61.919,48.957,76.995
-SOM,Somalia,country,2024,18.949,24.645,16.409,34.137,33.9,20.722,47.322
-SRB,Serbia,country,2024,7.24,7.436,7.065,21.448,59.162,52.619,66.56
-STP,Sao Tome and Principe,country,2024,9.057,9.178,8.94,8.56,23.391,22.771,24.028
-SUR,Suriname,country,2024,7.621,10.681,5.406,24.942,53.835,44.887,62.913
-SVK,Slovakia,country,2024,5.3,5.88,4.784,18.995,60.798,55.464,66.492
-SVN,Slovenia,country,2024,3.7,3.971,3.475,11.029,57.953,52.644,63.251
-SWE,Sweden,country,2024,8.4,8.505,8.305,24.336,64.735,61.68,67.772
-SWZ,Eswatini,country,2024,34.643,37.035,32.373,54.37,51.202,48.422,54.154
-SYR,Syrian Arab Republic,country,2024,13.359,25.313,10.836,32.768,36.989,12.772,61.654
-TCD,Chad,country,2024,1.053,0.728,1.27,1.452,59.595,47.554,71.776
-TGO,Togo,country,2024,1.948,2.096,1.807,3.4,57.886,56.604,59.155
-THA,Thailand,country,2024,0.781,0.826,0.743,4.66,67.129,59.473,75.353
-TJK,Tajikistan,country,2024,7.041,4.11,8.272,14.556,38.347,21.946,55.887
-TKM,Turkmenistan,country,2024,4.02,2.383,5.481,9.335,42.169,38.35,46.28
-TLS,Timor-Leste,country,2024,1.523,1.54,1.509,3.22,66.763,61.457,72.032
-TON,Tonga,country,2024,1.965,2.469,1.523,5.986,50.196,42.5,59.68
-TTO,Trinidad and Tobago,country,2024,3.318,3.835,2.941,7.993,58.153,48.149,68.516
-TUN,Tunisia,country,2024,15.341,20.72,13.037,38.85,45.486,26.635,65.271
-TUR,Türkiye,country,2024,8.8,11.926,7.176,16.287,54.2,36.786,71.873
-TWN,"Taiwan, China",country,2024,3.705,3.556,3.825,12.332,59.28,51.851,66.952
-TZA,"Tanzania, United Republic of",country,2024,1.557,2.2,0.939,2.334,83.749,80.288,87.368
-UGA,Uganda,country,2024,2.74,3.324,2.196,4.211,79.972,75.556,84.573
-URY,Uruguay,country,2024,8.209,9.406,7.193,26.698,65.018,57.264,73.458
-USA,United States of America,country,2024,4.022,3.914,4.112,8.92,61.959,56.561,67.353
-UZB,Uzbekistan,country,2024,4.439,6.558,3.252,10.809,57.701,41.273,74.241
-VCT,Saint Vincent and the Grenadines,country,2024,18.093,16.196,19.506,41.851,68.037,59.253,76.489
-VEN,"Venezuela, Bolivarian Republic of",country,2024,5.321,5.845,5.017,10.158,52.05,37.332,67.524
-VIR,United States Virgin Islands,country,2024,11.423,12.181,10.612,23.049,54.471,52.833,56.339
-VNM,Viet Nam,country,2024,1.602,1.473,1.725,6.338,73.134,68.905,77.684
-VUT,Vanuatu,country,2024,4.988,6.264,3.9,11.425,58.345,53.531,63.193
-WSM,Samoa,country,2024,4.855,7.473,3.355,12.667,43.084,31.145,55.203
-YEM,Yemen,country,2024,16.97,29.44,16.024,32.172,33.185,4.705,61.369
-ZAF,South Africa,country,2024,32.279,34.435,30.406,60.248,55.57,49.801,61.788
-ZMB,Zambia,country,2024,5.898,6.073,5.747,10.102,61.902,56.366,67.629
-ZWE,Zimbabwe,country,2024,9.435,9.601,9.271,15.429,67.725,62.115,74.358
-X01,World,world,2024,4.883,5.071,4.757,12.284,60.978,48.887,73.121
-X02,World: Low income,world_income_group,2024,5.402,5.31,5.469,8.808,62.757,52.226,73.59
-X03,World: Lower-middle income,world_income_group,2024,4.333,4.709,4.138,11.643,58.706,40.435,76.678
-X04,World: Upper-middle income,world_income_group,2024,5.543,5.579,5.517,15.153,62.672,53.276,72.139
-X05,World: High income,world_income_group,2024,4.356,4.522,4.219,10.95,61.24,54.493,68.17
-X06,Africa,region,2024,6.313,7.187,5.642,9.516,64.855,55.779,74.104
-X07,Africa: Low income,region_income_group,2024,4.621,4.984,4.324,7.242,66.539,58.86,74.474
-X08,Africa: Lower-middle income,region_income_group,2024,4.972,5.968,4.215,8.85,66.399,57.131,75.743
-X09,Africa: Upper-middle income,region_income_group,2024,24.23,30.855,20.361,47.675,50.28,36.697,64.148
-X10,Northern Africa,region,2024,9.955,17.616,7.93,22.314,43.115,18.04,68.141
-X11,Northern Africa: Lower-middle income,region_income_group,2024,8.066,14.781,6.19,19.785,44.604,19.503,69.635
-X12,Northern Africa: Upper-middle income,region_income_group,2024,12.855,22.255,10.538,32.326,42.163,16.998,66.401
-X13,Sub-Saharan Africa,region,2024,5.751,6.469,5.117,8.364,70.328,65.157,75.626
-X14,Sub-Saharan Africa: Low income,region_income_group,2024,4.117,4.562,3.734,6.556,69.106,63.023,75.385
-X15,Sub-Saharan Africa: Lower-middle income,region_income_group,2024,4.352,5.156,3.626,7.662,73.606,69.484,77.777
-X16,Sub-Saharan Africa: Upper-middle income,region_income_group,2024,30.312,32.831,28.166,56.19,56.05,50.022,62.464
-X17,Central Africa,region,2024,6.735,6.703,6.763,12.575,66.056,61.579,70.674
-X18,Eastern Africa,region,2024,4.499,5.352,3.747,7.445,71.664,65.816,77.764
-X19,Southern Africa,region,2024,31.021,33.123,29.193,56.443,56.09,50.349,62.265
-X20,Western Africa,region,2024,2.881,3.563,2.282,4.669,73.549,69.066,77.995
-X21,Americas,region,2024,5.261,5.892,4.777,11.55,62.583,53.518,71.948
-X23,Americas: Lower-middle income,region_income_group,2024,6.925,8.469,5.768,13,66.702,56.493,77.147
-X24,Americas: Upper-middle income,region_income_group,2024,5.645,6.83,4.792,12.299,62.702,51.126,74.926
-X25,Americas: High income,region_income_group,2024,4.615,4.557,4.662,10.165,62.087,56.416,67.789
-X26,Latin America and the Caribbean,region,2024,5.869,7.064,5.003,12.668,62.788,51.419,74.763
-X28,Latin America and the Caribbean: Lower-middle income,region_income_group,2024,6.925,8.469,5.768,13,66.702,56.493,77.147
-X29,Latin America and the Caribbean: Upper-middle income,region_income_group,2024,5.645,6.83,4.792,12.299,62.702,51.126,74.926
-X30,Latin America and the Caribbean: High income,region_income_group,2024,8.068,8.98,7.378,20.592,60.429,50.982,70.292
-X31,Caribbean,region,2024,6.777,8.792,5.243,18.33,59.382,50.154,69.054
-X32,Central America,region,2024,3.186,3.46,3.007,6.652,61.333,46.502,77.376
-X33,South America,region,2024,6.815,8.175,5.793,14.974,63.695,53.532,74.292
-X34,Northern America,region,2024,4.278,4.152,4.384,9.408,62.253,56.973,67.543
-X35,Northern America: High income,region_income_group,2024,4.278,4.152,4.384,9.408,62.253,56.973,67.543
-X36,Arab States,region,2024,9.54,16.327,8.162,26.596,49.599,18.67,74.728
-X37,Arab States: Lower-middle income,region_income_group,2024,20.148,27.781,18.142,40.516,42,17.5,66.453
-X39,Arab States: High income,region_income_group,2024,2.77,7.874,1.523,9.907,70.153,39.291,86.815
-X40,Asia and the Pacific,region,2024,4.106,3.798,4.295,13.187,60.564,46.378,74.533
-X41,Asia and the Pacific: Low income,region_income_group,2024,7.003,5.19,7.94,13.062,58.453,39.493,77.755
-X42,Asia and the Pacific: Lower-middle income,region_income_group,2024,3.945,3.871,3.979,12.757,56.62,35.55,77.163
-X43,Asia and the Pacific: Upper-middle income,region_income_group,2024,4.341,3.863,4.709,14.423,64.345,56.445,72.133
-X44,Asia and the Pacific: High income,region_income_group,2024,2.912,2.805,3.001,6.578,63.599,56.49,71.041
-X45,Eastern Asia,region,2024,4.332,3.806,4.769,13.939,64.907,59.173,70.589
-X47,Eastern Asia: Upper-middle income,region_income_group,2024,4.591,3.991,5.089,15.038,64.901,59.433,70.264
-X48,Eastern Asia: High income,region_income_group,2024,2.715,2.587,2.82,5.277,62.928,55.383,70.874
-X49,South-Eastern Asia and the Pacific,region,2024,2.548,2.451,2.62,9.574,66.624,56.042,77.438
-X51,South-Eastern Asia and the Pacific: Lower-middle income,region_income_group,2024,1.928,1.973,1.892,6.433,65.27,56.979,73.905
-X52,South-Eastern Asia and the Pacific: Upper-middle income,region_income_group,2024,2.85,2.653,2.985,11.894,67.561,54.593,80.64
-X53,South-Eastern Asia and the Pacific: High income,region_income_group,2024,3.956,3.916,3.991,10.107,67.411,62.906,71.969
-X54,South-Eastern Asia,region,2024,2.461,2.354,2.54,9.601,66.801,55.766,78.084
-X55,Pacific Islands,region,2024,3.901,3.804,3.988,9.205,63.987,60.192,67.834
-X56,Southern Asia,region,2024,4.571,4.729,4.51,14.092,54.286,30.678,77.08
-X58,Southern Asia: Lower-middle income,region_income_group,2024,4.33,4.438,4.288,13.837,55.223,31.955,77.669
-X59,Southern Asia: Upper-middle income,region_income_group,2024,8.111,14.974,6.708,21.23,41.397,14.258,67.752
-X60,Europe and Central Asia,region,2024,5.489,5.829,5.204,13.689,58.47,51.287,66.254
-X61,Europe and Central Asia: Lower-middle income,region_income_group,2024,4.645,5.92,3.94,10.982,54.108,38.043,70.577
-X62,Europe and Central Asia: Upper-middle income,region_income_group,2024,7.87,9.259,6.857,15.118,57.006,46.163,68.797
-X63,Europe and Central Asia: High income,region_income_group,2024,4.919,5.027,4.822,13.423,59.139,53.478,65.289
-X64,"Northern, Southern and Western Europe",region,2024,6.122,6.284,5.98,14.833,58.427,53.22,63.923
-X65,"Northern, Southern and Western Europe: Upper-middle income",region_income_group,2024,9.361,9.728,9.053,24.432,57.059,49.56,65.364
-X66,"Northern, Southern and Western Europe: High income",region_income_group,2024,6.015,6.172,5.876,14.598,58.473,53.347,63.875
-X67,Northern Europe,region,2024,5.162,4.958,5.348,14.987,62.473,58.439,66.681
-X68,Southern Europe,region,2024,8.614,9.675,7.735,23.049,54.01,47.389,61.079
-X69,Western Europe,region,2024,4.937,4.784,5.074,11.444,59.65,54.941,64.609
-X70,Eastern Europe,region,2024,3.695,3.956,3.458,11.388,59.536,52.777,67.387
-X72,Eastern Europe: Upper-middle income,region_income_group,2024,7.527,8.729,6.419,15.442,56.677,49.986,64.652
-X73,Eastern Europe: High income,region_income_group,2024,2.912,2.972,2.857,10.462,60.157,53.391,67.97
-X74,Central Asia,region,2024,4.663,5.472,4.113,8.729,57.274,45.259,69.86
-X75,Central and Western Asia: Lower-middle income,region_income_group,2024,4.645,5.92,3.94,10.982,54.108,38.043,70.577
-X76,Central and Western Asia: Upper-middle income,region_income_group,2024,7.824,9.458,6.764,14.46,57.137,44.019,70.835
-X77,Central and Western Asia: High income,region_income_group,2024,3.786,3.657,3.904,6.67,65.737,62.085,69.485
-X78,Central and Western Asia,region,2024,6.813,8.242,5.9,13.185,56.846,43.508,70.696
-X79,Western Asia,region,2024,8.174,10.102,6.988,15.622,56.579,42.406,71.215
-X82,European Union 28,other_grouping,2024,5.679,5.834,5.544,14.759,58.1,52.597,63.932
-X83,G20,other_grouping,2024,4.841,4.995,4.734,12.433,61.761,50.647,72.867
-X84,ASEAN,other_grouping,2024,2.463,2.355,2.542,9.617,66.801,55.756,78.095
-X85,BRICS,other_grouping,2024,4.828,4.918,4.772,15.022,60.577,46.71,74.134
-X87,World excluding BRICS,other_grouping,2024,4.937,5.207,4.74,10.237,61.377,51.036,72.048
-X88,G7,other_grouping,2024,4.272,4.174,4.354,9.952,60.666,54.92,66.593
-X89,MENA,other_grouping,2024,9.496,16.803,7.815,23.936,44.981,17.498,70.446
-X90,Arab League,other_grouping,2024,9.998,17.34,8.217,24.577,45.384,18.478,70.164
-X91,CARICOM,other_grouping,2024,10.857,13.25,8.833,28.856,63.806,57.341,70.533
-X92,European Union 27,other_grouping,2024,5.887,6.111,5.694,14.855,57.589,51.877,63.651
-X94,Arab States: Low income,region_income_group,2024,15.348,26.682,13.845,32.43,34.792,8.141,61.489
-X97,APEC,other_grouping,2024,3.853,3.542,4.104,11.777,64.669,57.539,71.885
-X98,World excluding India and China,other_grouping,2024,5.162,5.629,4.829,10.96,61.277,50.175,72.701
-X99,World: Lower-middle income excluding India,other_grouping,2024,4.476,5.107,4.066,9.269,61.738,48.053,75.737
-XA1,World: Upper-middle income excluding China,other_grouping,2024,6.65,7.693,5.967,15.247,60.26,46.81,74.214
+AGO,Angola,country,2025,10.391,10.603,10.174,18.91,75.117,74.312,75.959
+ALB,Albania,country,2025,8.434,9.096,7.875,22.279,62.626,56.099,69.449
+ARE,United Arab Emirates,country,2025,1.744,3.616,1.172,4.901,81.296,56.62,93.8
+ARG,Argentina,country,2025,7.377,8.219,6.733,19.314,62.222,53.089,71.651
+ARM,Armenia,country,2025,13.417,14.428,12.508,26.925,59.832,51.641,69.796
+AUS,Australia,country,2025,4.197,4.023,4.357,9.627,66.49,62.693,70.403
+AUT,Austria,country,2025,5.778,5.444,6.075,12.182,60.758,56.029,65.702
+AZE,Azerbaijan,country,2025,5.697,6.572,4.853,14.173,65.922,62.315,69.819
+BDI,Burundi,country,2025,0.894,0.804,0.988,1.639,78.188,78.299,78.073
+BEL,Belgium,country,2025,6.2,5.613,6.715,17.504,55.142,50.537,59.935
+BEN,Benin,country,2025,1.615,1.429,1.797,3.074,75.787,74.539,77.046
+BFA,Burkina Faso,country,2025,5.167,6.202,4.298,9.703,69.007,61.993,76.256
+BGD,Bangladesh,country,2025,3.792,3.564,3.91,9.274,58.522,38.553,79.941
+BGR,Bulgaria,country,2025,3.5,3.343,3.638,13.135,56.546,50.778,62.826
+BHR,Bahrain,country,2025,0.868,3.408,0.15,2.985,72.023,44.784,86.974
+BHS,Bahamas,country,2025,8.353,8.622,8.073,14.218,75.63,72.867,78.734
+BIH,Bosnia and Herzegovina,country,2025,10.732,13.879,8.435,30.68,49.717,39.59,61.13
+BLR,Belarus,country,2025,2.531,2.144,2.912,9.454,63.736,58.218,70.301
+BLZ,Belize,country,2025,8.955,13.718,5.887,20.414,59.1,46.472,71.641
+BOL,"Bolivia, Plurinational State of",country,2025,2.518,3.067,2.038,4.127,79.35,73.708,85.045
+BRA,Brazil,country,2025,5.832,7.17,4.803,13.602,63.359,53.739,73.478
+BRB,Barbados,country,2025,6.272,5.593,6.95,16.704,66.193,62.845,69.914
+BRN,Brunei Darussalam,country,2025,5.354,7.063,4.211,20.712,64.233,55.201,72.129
+BTN,Bhutan,country,2025,3.359,4.568,2.574,17.932,64.737,55.209,72.908
+BWA,Botswana,country,2025,24.608,26.69,22.744,44.694,69.62,65.174,74.146
+CAN,Canada,country,2025,6.819,6.487,7.116,13.953,64.382,60.011,68.863
+CHE,Switzerland,country,2025,4.841,4.852,4.832,8.759,66.741,62.193,71.398
+CHL,Chile,country,2025,8.894,9.56,8.386,22.02,62.64,53.609,71.87
+CHN,China,country,2025,4.65,4.04,5.151,15.587,63.8,58.137,69.356
+CIV,Côte d'Ivoire,country,2025,2.27,2.53,2.072,4.234,66.011,58.29,73.408
+CMR,Cameroon,country,2025,3.535,4.121,3.072,6.569,65.238,56.988,73.674
+COD,"Congo, Democratic Republic of the",country,2025,4.746,4.789,4.705,8.227,62.984,60.454,65.599
+COG,Congo,country,2025,19.678,21.064,18.364,40.401,69.988,67.661,72.343
+COL,Colombia,country,2025,8.428,10.702,6.806,17.6,65.172,53.105,77.774
+COM,Comoros,country,2025,3.589,4.217,3.121,8.572,54.852,46.898,62.791
+CPV,Cape Verde,country,2025,11.977,11.443,12.382,28.545,56.139,49.098,62.983
+CRI,Costa Rica,country,2025,6.342,7.174,5.79,20.13,58.025,45.412,71.139
+CUB,Cuba,country,2025,2.174,2.278,2.11,3.912,51.77,38.699,65.43
+CYP,Cyprus,country,2025,4.4,4.838,4.031,13.22,67.392,61.825,72.925
+CZE,Czechia,country,2025,2.8,3.129,2.523,10.566,61.018,54.646,67.657
+DEU,Germany,country,2025,3.8,3.435,4.122,6.999,61.139,56.193,66.274
+DJI,Djibouti,country,2025,38.782,48.552,33.606,75.881,46.018,31.337,61.212
+DNK,Denmark,country,2025,6.4,6.4,6.4,13.916,65.159,60.465,69.964
+DOM,Dominican Republic,country,2025,5.166,7.991,3.068,12.447,68.138,57.233,79.373
+DZA,Algeria,country,2025,11.274,20.398,9.014,28.573,41.529,16.82,65.295
+ECU,Ecuador,country,2025,3.232,4.092,2.653,7.895,66.148,52.661,79.924
+EGY,Egypt,country,2025,6.101,12.01,4.108,15.998,47.849,24.207,71.339
+ESP,Spain,country,2025,10.5,11.872,9.278,24.866,57.467,52.819,62.354
+EST,Estonia,country,2025,7.5,6.633,8.341,20.723,65.384,60.64,70.755
+ETH,Ethiopia,country,2025,3.207,4.467,2.269,5.345,67.232,56.856,77.794
+FIN,Finland,country,2025,9.7,9.125,10.228,21.718,59.735,56.288,63.3
+FJI,Fiji,country,2025,5.484,7.171,4.556,16.149,54.844,38.268,72.013
+FRA,France,country,2025,7.7,7.597,7.797,19.542,55.73,51.858,59.941
+GAB,Gabon,country,2025,17.421,21.817,14.316,34.67,50.648,42.758,58.241
+GBR,United Kingdom of Great Britain and Northern Ireland,country,2025,4.896,4.549,5.214,15.21,62.252,58.167,66.531
+GEO,Georgia,country,2025,8.196,6.583,9.732,23.11,67.202,59.966,75.924
+GHA,Ghana,country,2025,3.231,3.245,3.217,5.951,64.755,64.315,65.201
+GIN,Guinea,country,2025,4.968,5.072,4.893,6.975,50.882,41.257,61.02
+GMB,Gambia,country,2025,7.053,7.312,6.828,12.834,52.182,47.912,56.57
+GNB,Guinea-Bissau,country,2025,2.635,1.818,3.369,2.821,64.683,59.643,69.99
+GRC,Greece,country,2025,8.838,11.12,6.971,18.989,52.45,45.398,60.089
+GTM,Guatemala,country,2025,2.327,3.32,1.714,4.707,68.067,51.052,85.723
+GUM,Guam,country,2025,5.25,4.977,5.476,12.015,62.042,56.329,67.697
+GUY,Guyana,country,2025,6.606,9.02,4.787,11.671,54.455,44.85,64.937
+HKG,"Hong Kong, China",country,2025,3.652,2.956,4.391,11.257,56.652,52.421,61.967
+HND,Honduras,country,2025,4.851,6.845,3.727,8.175,58.16,41.921,74.418
+HRV,Croatia,country,2025,4.9,4.32,5.425,18.414,53.152,48.355,58.403
+HTI,Haiti,country,2025,14.477,17.684,11.733,37.281,64.198,58.101,70.533
+HUN,Hungary,country,2025,4.4,4.243,4.539,13.829,60.959,54.63,67.956
+IDN,Indonesia,country,2025,3.299,3.074,3.445,13.089,67.48,53.085,81.942
+IND,India,country,2025,4.506,4.378,4.558,17.824,56.281,33.536,77.785
+IRL,Ireland,country,2025,4.7,4.646,4.748,11.612,65.482,60.54,70.599
+IRN,"Iran, Islamic Republic of",country,2025,7.803,14.639,6.439,20.559,41.111,13.856,67.682
+IRQ,Iraq,country,2025,15.559,30.114,13.348,32.133,41.641,10.904,72.828
+ISL,Iceland,country,2025,4.5,4.445,4.546,9.445,77.005,72.29,81.501
+ISR,Israel,country,2025,3,2.898,3.095,4.711,62.999,59.969,66.122
+ITA,Italy,country,2025,6.1,6.723,5.636,20.295,49.423,41.016,58.323
+JAM,Jamaica,country,2025,3.265,4.222,2.436,10.724,66.277,60.427,72.339
+JOR,Jordan,country,2025,16.808,24.875,14.618,39.231,40.692,17.999,61.873
+JPN,Japan,country,2025,2.5,2.284,2.681,3.755,63.291,56.04,71.009
+KAZ,Kazakhstan,country,2025,4.856,5.473,4.278,3.847,67.77,62.765,73.246
+KEN,Kenya,country,2025,5.428,7.391,3.679,12.079,67.969,63.22,72.845
+KGZ,Kyrgyzstan,country,2025,3.479,4.163,3.019,8.354,57.935,45.35,71.282
+KHM,Cambodia,country,2025,0.253,0.206,0.297,0.723,79.706,74.086,85.751
+KOR,Republic of Korea,country,2025,2.789,2.741,2.828,5.671,64.558,57.301,71.893
+KWT,Kuwait,country,2025,2.194,6.149,0.957,15.272,72.586,47.065,87.406
+LAO,Lao People's Democratic Republic,country,2025,1.148,0.845,1.414,2.172,66.512,61.954,71.086
+LBR,Liberia,country,2025,2.826,2.207,3.403,2.157,45.782,43.715,47.892
+LBY,Libya,country,2025,18.217,24.331,15.021,48.856,48.313,33.61,62.637
+LCA,Saint Lucia,country,2025,7.661,8.197,7.196,20.969,68.905,62.809,75.238
+LKA,Sri Lanka,country,2025,3.865,6.353,2.667,19.94,49.072,30.457,69.525
+LSO,Lesotho,country,2025,18.712,21.688,16.124,30.741,66.258,59.193,73.928
+LTU,Lithuania,country,2025,6.9,5.836,7.948,14.051,63.058,58.521,68.271
+LUX,Luxembourg,country,2025,6.5,6.823,6.221,18.45,60.94,56.802,65.043
+LVA,Latvia,country,2025,6.9,6.102,7.702,14.768,61.282,56.322,67.234
+MAC,"Macau, China",country,2025,2.18,1.928,2.464,6.593,68.296,66.122,70.934
+MAR,Morocco,country,2025,8.898,10.583,8.404,23.381,43.994,19.992,67.87
+MDA,Republic of Moldova,country,2025,1.279,1.187,1.384,2.349,71.571,69.005,74.75
+MDG,Madagascar,country,2025,3.064,3.342,2.829,5.56,75.347,68.906,81.831
+MDV,Maldives,country,2025,4.285,3.639,4.508,15.595,71.728,50.838,83.589
+MEX,Mexico,country,2025,2.542,2.628,2.484,5.59,61.849,47.612,77.438
+MKD,North Macedonia,country,2025,11.531,10.587,12.242,29.146,51.93,43.034,61.513
+MLI,Mali,country,2025,4.481,7.019,3.085,9.578,63.017,45.037,80.734
+MLT,Malta,country,2025,3.1,3.042,3.143,9.447,65.455,57.609,72.715
+MMR,Myanmar,country,2025,3.068,3.726,2.657,11.276,60.785,46.086,75.924
+MNE,Montenegro,country,2025,11.562,12.314,10.886,26.019,63.836,57.416,70.982
+MNG,Mongolia,country,2025,5.408,4.768,5.91,10.424,61.433,53.072,70.096
+MOZ,Mozambique,country,2025,6.766,7.435,6.045,11.645,79.015,77.621,80.573
+MRT,Mauritania,country,2025,10.182,14.837,7.856,23.049,40.629,26.012,56.499
+MUS,Mauritius,country,2025,5.286,7.27,3.888,16.295,58.223,48.032,68.446
+MWI,Malawi,country,2025,4.968,5.928,4.077,6.757,69.639,64.469,75.239
+MYS,Malaysia,country,2025,3.832,4.018,3.721,12.2,64.634,50.909,77.045
+NAM,Namibia,country,2025,19.032,17.882,20.112,37.489,59.153,55.37,63.209
+NCL,New Caledonia,country,2025,10.351,10.97,9.813,34.597,58.981,53.678,64.521
+NER,Niger,country,2025,0.393,0.275,0.489,0.395,79.367,71.725,86.788
+NGA,Nigeria,country,2025,3.458,4.288,2.688,5.478,81.6,79.363,83.792
+NIC,Nicaragua,country,2025,4.969,5.062,4.889,9.352,76.945,68.482,85.902
+NLD,Netherlands,country,2025,3.9,4.006,3.806,8.961,68.023,63.406,72.748
+NOR,Norway,country,2025,4.5,4.077,4.873,14.002,65.409,61.587,69.195
+NPL,Nepal,country,2025,10.533,11.956,9.639,20.964,41.421,29.741,54.974
+NZL,New Zealand,country,2025,5.26,5.447,5.09,15.685,69.742,65.586,74.007
+OMN,Oman,country,2025,3.468,10.134,2.038,18.903,66.093,34.403,82.359
+PAK,Pakistan,country,2025,6.957,9.996,5.954,12.481,55.019,27.547,82.022
+PAN,Panama,country,2025,8.208,10.419,6.624,19.515,62.525,51.757,73.474
+PER,Peru,country,2025,4.319,4.971,3.788,8.581,72.283,64.047,80.732
+PHL,Philippines,country,2025,2.175,2.45,1.976,6.977,60.305,49.998,70.853
+PNG,Papua New Guinea,country,2025,2.611,2.129,3.052,3.784,52.96,51.748,54.117
+POL,Poland,country,2025,3.018,3.242,2.825,11.765,58.832,52.219,66.016
+PRI,Puerto Rico,country,2025,5.6,4.505,6.453,12.088,42.902,35.112,51.864
+PRT,Portugal,country,2025,6,6.451,5.557,19.154,58.681,54.964,62.855
+PRY,Paraguay,country,2025,4.634,5.665,3.86,10.689,72.808,62.107,83.628
+PYF,French Polynesia,country,2025,11.706,12.711,10.919,36.742,52.615,46.473,58.685
+QAT,Qatar,country,2025,0.103,0.309,0.057,0.559,88.041,63.161,96.487
+ROU,Romania,country,2025,6.1,5.985,6.185,26.13,51.608,42.228,61.801
+RUS,Russian Federation,country,2025,2.135,2.266,2.01,7.464,62.061,55.359,70.137
+RWA,Rwanda,country,2025,5.363,5.722,5.046,8.532,63.351,57.06,70.182
+SAU,Saudi Arabia,country,2025,3.238,8.285,2.014,11.299,67.407,35.916,85.621
+SEN,Senegal,country,2025,4.571,5.716,3.967,5.073,44.297,30.739,57.745
+SGP,Singapore,country,2025,3.255,3.296,3.223,6.972,67.872,62.157,73.207
+SLB,Solomon Islands,country,2025,1.43,1.49,1.375,2.936,84.274,82.28,86.2
+SLE,Sierra Leone,country,2025,1.56,1.155,1.952,2.177,65.583,63.879,67.317
+SLV,El Salvador,country,2025,2.925,3.282,2.67,7.176,60.214,46.741,75.859
+SOM,Somalia,country,2025,10.969,12.923,10.096,18.079,32.369,19.795,45.178
+SRB,Serbia,country,2025,7.301,7.586,7.044,21.698,59.008,52.609,66.263
+STP,Sao Tome and Principe,country,2025,6.746,6.864,6.632,6.337,31.247,30.282,32.241
+SUR,Suriname,country,2025,7.645,10.734,5.438,24.991,54.85,45.361,64.486
+SVK,Slovakia,country,2025,5.4,5.77,5.074,15.251,60.733,55.064,66.786
+SVN,Slovenia,country,2025,3.9,4.277,3.58,12.318,57.707,53.091,62.305
+SWE,Sweden,country,2025,8.8,8.748,8.847,24.24,66.6,63.306,69.872
+SWZ,Eswatini,country,2025,34.169,36.631,31.881,54.074,51.961,48.64,55.483
+TCD,Chad,country,2025,3.032,2.063,3.646,8.466,52.816,40.753,65.015
+TGO,Togo,country,2025,1.935,2.084,1.795,3.309,70.201,68.187,72.196
+THA,Thailand,country,2025,0.604,0.662,0.555,3.943,66.281,58.909,74.215
+TJK,Tajikistan,country,2025,6.982,4.09,8.255,14.764,39.665,23.472,56.971
+TKM,Turkmenistan,country,2025,3.958,2.338,5.39,8.914,44.788,40.576,49.314
+TLS,Timor-Leste,country,2025,1.518,1.537,1.506,3.635,35.068,27.537,42.548
+TON,Tonga,country,2025,1.834,2.598,1.175,5.631,51.425,43.16,61.584
+TTO,Trinidad and Tobago,country,2025,4.007,4.198,3.863,11.194,53.715,45.244,62.503
+TUN,Tunisia,country,2025,15.356,20.723,13.042,38.82,45.208,26.606,64.724
+TUR,Türkiye,country,2025,8.4,11.364,6.878,15.336,53.818,36.232,71.683
+TWN,"Taiwan, China",country,2025,3.484,3.338,3.601,11.919,59.43,52.022,67.094
+TZA,"Tanzania, United Republic of",country,2025,2.776,4.052,1.559,5.004,85.002,81.218,88.957
+UGA,Uganda,country,2025,2.632,3.205,2.099,4.142,78.845,74.514,83.352
+URY,Uruguay,country,2025,7.339,8.873,6.048,24.391,65.041,57.063,73.714
+USA,United States of America,country,2025,4.282,4.181,4.366,9.961,61.631,56.188,67.067
+UZB,Uzbekistan,country,2025,4.47,6.555,3.248,10.924,57.944,42.691,73.303
+VCT,Saint Vincent and the Grenadines,country,2025,18.305,16.337,19.733,35.304,66.509,56.959,75.726
+VEN,"Venezuela, Bolivarian Republic of",country,2025,5.553,6.056,5.231,10.231,59.927,45.655,74.937
+VNM,Viet Nam,country,2025,1.534,1.43,1.633,6.335,73.022,68.693,77.681
+VUT,Vanuatu,country,2025,1.412,1.492,1.339,2.759,68.748,65.429,72.092
+WSM,Samoa,country,2025,4.798,7.39,3.317,12.44,42.836,30.908,54.938
+YEM,Yemen,country,2025,17.185,29.715,16.209,32.724,33.187,4.822,61.238
+ZAF,South Africa,country,2025,32.34,34.481,30.449,60.379,55.628,50.272,61.407
+ZMB,Zambia,country,2025,5.692,6.25,5.215,11.046,64.197,58.24,70.357
+ZWE,Zimbabwe,country,2025,9.164,9.378,8.961,15.253,62.454,56.139,69.885
+X01,World,world,2025,4.952,5.144,4.822,12.739,61.002,49.02,73.033
+X02,World: Low income,world_income_group,2025,5.378,5.486,5.301,9.007,61.526,50.448,72.92
+X03,World: Lower-middle income,world_income_group,2025,4.832,5.347,4.568,12.91,59.086,40.524,77.255
+X04,World: Upper-middle income,world_income_group,2025,5.211,5.244,5.186,14.614,62.365,53.006,71.823
+X05,World: High income,world_income_group,2025,4.444,4.572,4.338,11.372,61.296,54.637,68.131
+X06,Africa,region,2025,6.291,7.308,5.506,9.588,64.702,55.86,73.71
+X07,Africa: Low income,region_income_group,2025,4.578,5.164,4.107,7.5,65.333,57.203,73.735
+X08,Africa: Lower-middle income,region_income_group,2025,5.001,6.034,4.2,8.756,66.912,58.234,75.655
+X09,Africa: Upper-middle income,region_income_group,2025,23.998,30.215,20.172,46.709,50.549,38.107,63.26
+X10,Northern Africa,region,2025,9.386,15.665,7.438,21.312,44.678,21.167,68.149
+X11,Northern Africa: Lower-middle income,region_income_group,2025,7.446,12.523,5.753,18.511,46.757,23.424,70.024
+X12,Northern Africa: Upper-middle income,region_income_group,2025,12.388,21.374,9.827,30.857,42.485,19.2,64.922
+X13,Sub-Saharan Africa,region,2025,5.797,6.632,5.063,8.467,69.698,64.406,75.115
+X14,Sub-Saharan Africa: Low income,region_income_group,2025,4.056,4.699,3.511,6.793,67.741,61.148,74.546
+X15,Sub-Saharan Africa: Lower-middle income,region_income_group,2025,4.5,5.333,3.745,7.635,73.405,69.372,77.481
+X16,Sub-Saharan Africa: Upper-middle income,region_income_group,2025,30.253,32.478,28.306,56.136,56.307,50.952,62.012
+X17,Central Africa,region,2025,6.318,6.622,6.039,11.608,64.863,61.012,68.836
+X18,Eastern Africa,region,2025,4.361,5.381,3.473,7.303,71.047,64.78,77.58
+X19,Southern Africa,region,2025,31.096,33.127,29.296,56.6,56.454,51.155,62.16
+X20,Western Africa,region,2025,3.307,3.933,2.762,5.412,72.917,68.201,77.591
+X21,Americas,region,2025,5.042,5.64,4.581,11.156,63.031,54.067,72.292
+X23,Americas: Lower-middle income,region_income_group,2025,6.163,7.335,5.31,11.588,65.384,54.174,76.988
+X24,Americas: Upper-middle income,region_income_group,2025,5.051,6.145,4.251,11.174,63.791,52.478,75.74
+X25,Americas: High income,region_income_group,2025,4.86,4.805,4.905,11.035,61.758,56.05,67.497
+X26,Latin America and the Caribbean,region,2025,5.333,6.421,4.535,11.55,63.72,52.535,75.501
+X28,Latin America and the Caribbean: Lower-middle income,region_income_group,2025,6.163,7.335,5.31,11.588,65.384,54.174,76.988
+X29,Latin America and the Caribbean: Upper-middle income,region_income_group,2025,5.051,6.145,4.251,11.174,63.791,52.478,75.74
+X30,Latin America and the Caribbean: High income,region_income_group,2025,7.914,8.742,7.287,20.073,60.127,50.714,69.953
+X31,Caribbean,region,2025,6.863,8.882,5.337,18.019,59.788,50.282,69.757
+X32,Central America,region,2025,3.022,3.387,2.776,6.451,62.608,48.372,77.998
+X33,South America,region,2025,6.092,7.298,5.181,13.409,64.543,54.445,75.073
+X34,Northern America,region,2025,4.561,4.443,4.661,10.407,61.922,56.597,67.255
+X35,Northern America: High income,region_income_group,2025,4.561,4.443,4.661,10.407,61.922,56.597,67.255
+X36,Arab States,region,2025,9.363,15.225,8.113,26.042,50.382,19.739,75.322
+X37,Arab States: Lower-middle income,region_income_group,2025,21.389,28.333,19.234,36.999,46.475,21.253,73.57
+X38,Arab States: Upper-middle income,region_income_group,2025,15.818,28.557,13.591,33.327,41.441,12.351,70.441
+X39,Arab States: High income,region_income_group,2025,2.554,6.387,1.559,9.503,71.745,42.029,87.864
+X40,Asia and the Pacific,region,2025,4.288,3.968,4.484,14.21,60.429,46.331,74.314
+X41,Asia and the Pacific: Low income,region_income_group,2025,6.916,5.025,7.808,12.686,56.22,35.754,77.011
+X42,Asia and the Pacific: Lower-middle income,region_income_group,2025,4.646,4.746,4.603,15.193,56.469,34.212,77.973
+X43,Asia and the Pacific: Upper-middle income,region_income_group,2025,4.119,3.698,4.442,13.944,63.506,55.405,71.549
+X44,Asia and the Pacific: High income,region_income_group,2025,2.965,2.811,3.096,6.505,63.56,56.83,70.61
+X45,Eastern Asia,region,2025,4.375,3.832,4.823,14.319,63.904,58.014,69.742
+X47,Eastern Asia: Upper-middle income,region_income_group,2025,4.651,4.042,5.153,15.578,63.795,58.126,69.357
+X48,Eastern Asia: High income,region_income_group,2025,2.715,2.532,2.867,4.977,62.957,55.803,70.499
+X49,South-Eastern Asia and the Pacific,region,2025,2.549,2.46,2.615,9.714,66.4,55.901,77.134
+X51,South-Eastern Asia and the Pacific: Lower-middle income,region_income_group,2025,2.188,2.334,2.08,6.757,63.745,53.251,74.52
+X52,South-Eastern Asia and the Pacific: Upper-middle income,region_income_group,2025,2.479,2.34,2.58,10.205,66.75,55.818,77.927
+X53,South-Eastern Asia and the Pacific: High income,region_income_group,2025,4.288,4.231,4.34,10.62,66.945,62.715,71.224
+X54,South-Eastern Asia,region,2025,2.449,2.352,2.521,9.732,66.564,55.601,77.779
+X55,Pacific Islands,region,2025,4.101,3.957,4.231,9.481,63.955,60.401,67.557
+X56,Southern Asia,region,2025,4.974,5.21,4.881,15.893,55.031,31.849,77.421
+X58,Southern Asia: Lower-middle income,region_income_group,2025,4.781,4.939,4.716,15.713,56.118,33.263,78.134
+X59,Southern Asia: Upper-middle income,region_income_group,2025,6.871,11.49,5.69,20.374,42.853,17.476,68.129
+X60,Europe and Central Asia,region,2025,5.466,5.788,5.196,13.69,58.767,51.638,66.488
+X61,Europe and Central Asia: Lower-middle income,region_income_group,2025,4.669,5.905,3.956,11.055,54.556,39.417,70.077
+X62,Europe and Central Asia: Upper-middle income,region_income_group,2025,7.565,8.96,6.545,14.348,57.749,46.811,69.638
+X63,Europe and Central Asia: High income,region_income_group,2025,4.956,5.027,4.892,13.695,59.314,53.716,65.393
+X64,"Northern, Southern and Western Europe",region,2025,6.225,6.325,6.136,15.267,58.619,53.498,64.02
+X65,"Northern, Southern and Western Europe: Upper-middle income",region_income_group,2025,8.812,9.496,8.238,24.432,57.036,49.498,65.39
+X66,"Northern, Southern and Western Europe: High income",region_income_group,2025,6.14,6.224,6.066,15.057,58.673,53.637,63.975
+X67,Northern Europe,region,2025,5.714,5.385,6.015,16.05,63.108,59.01,67.379
+X68,Southern Europe,region,2025,7.984,8.991,7.148,22.133,53.872,47.33,60.849
+X69,Western Europe,region,2025,5.307,5.11,5.485,12.122,59.84,55.299,64.619
+X70,Eastern Europe,region,2025,3.633,3.953,3.341,11.149,60.323,53.531,68.21
+X72,Eastern Europe: Upper-middle income,region_income_group,2025,7.402,8.722,6.181,15.079,60.057,53.179,68.23
+X73,Eastern Europe: High income,region_income_group,2025,2.797,2.885,2.718,10.172,60.382,53.611,68.206
+X74,Central Asia,region,2025,4.675,5.456,4.134,8.766,57.067,45.666,69.003
+X75,Central and Western Asia: Lower-middle income,region_income_group,2025,4.669,5.905,3.956,11.055,54.556,39.417,70.077
+X76,Central and Western Asia: Upper-middle income,region_income_group,2025,7.481,9.014,6.495,13.577,56.859,43.597,70.708
+X77,Central and Western Asia: High income,region_income_group,2025,3.211,3.177,3.242,5.363,63.625,60.229,67.105
+X78,Central and Western Asia,region,2025,6.538,7.87,5.683,12.502,56.648,43.452,70.351
+X79,Western Asia,region,2025,7.727,9.534,6.624,14.694,56.383,42.046,71.195
+X82,European Union 28,other_grouping,2025,5.803,5.904,5.714,15.227,58.314,52.916,64.031
+X83,G20,other_grouping,2025,4.905,5.053,4.802,12.894,61.608,50.594,72.612
+X84,ASEAN,other_grouping,2025,2.449,2.352,2.521,9.732,66.564,55.601,77.779
+X85,BRICS,other_grouping,2025,4.87,4.905,4.848,15.737,60.418,46.653,73.874
+X87,World excluding BRICS,other_grouping,2025,5.033,5.358,4.794,10.547,61.585,51.341,72.154
+X88,G7,other_grouping,2025,4.502,4.372,4.612,10.697,60.586,54.953,66.394
+X89,MENA,other_grouping,2025,9.123,15.389,7.535,23.136,45.981,19.335,70.68
+X90,Arab League,other_grouping,2025,9.48,15.504,7.849,23.446,46.558,20.686,70.397
+X91,CARICOM,other_grouping,2025,10.75,13.149,8.729,28.483,63.129,56.572,69.958
+X92,European Union 27,other_grouping,2025,5.949,6.129,5.793,15.231,57.726,52.136,63.656
+X94,Arab States: Low income,region_income_group,2025,15.317,26.465,13.798,32.356,35.063,8.411,61.722
+X97,APEC,other_grouping,2025,3.88,3.564,4.136,12.035,63.988,56.812,71.252
+X98,World excluding India and China,other_grouping,2025,5.163,5.662,4.807,11.092,61.484,50.502,72.781
+X99,World: Lower-middle income excluding India,other_grouping,2025,5.171,6.091,4.58,9.862,62.301,48.239,76.624
+XA1,World: Upper-middle income excluding China,other_grouping,2025,5.756,6.551,5.218,13.906,61.031,48.37,74.183

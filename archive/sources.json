@@ -3,30 +3,30 @@
     "UNE_2EAP_SEX_AGE_RT_A",
     "EAP_2WAP_SEX_AGE_RT_A"
   ],
-  "edition": "Nov. 2025",
+  "edition": "Nov. 2026",
   "ilostat_last_update": {
-    "UNE_2EAP_SEX_AGE_RT_A": "02/12/2025 13:33:47",
-    "EAP_2WAP_SEX_AGE_RT_A": "02/12/2025 17:36:06"
+    "UNE_2EAP_SEX_AGE_RT_A": "04/12/2026 22:24:10",
+    "EAP_2WAP_SEX_AGE_RT_A": "04/12/2026 22:24:10"
   },
-  "retrieved": "2026-12-04",
+  "retrieved": "2026-12-06",
   "files": [
     {
       "name": "UNE_2EAP_SEX_AGE_RT_A.csv.gz",
       "url": "https://rplumber.ilo.org/data/indicator?id=UNE_2EAP_SEX_AGE_RT_A&format=.csv.gz",
-      "bytes": 556886,
-      "sha256": "798a48432590eaedde9e4986a5723bf280cf8641e5f52621f3c713facfe7778b"
+      "bytes": 570527,
+      "sha256": "baada39067eb9c54f603245f50fa1973e019156828792d7b8d8517bf7c3166ed"
     },
     {
       "name": "EAP_2WAP_SEX_AGE_RT_A.csv.gz",
       "url": "https://rplumber.ilo.org/data/indicator?id=EAP_2WAP_SEX_AGE_RT_A&format=.csv.gz",
-      "bytes": 1788696,
-      "sha256": "e61ada2f71828cafe99f4e8add5ed3681e579fc8e2faca7dd0af7a66246950ee"
+      "bytes": 1835790,
+      "sha256": "55ddec2f9b69492abf1d0a2f407fb444f04468f0b366a15d8389835f90be71f5"
     },
     {
       "name": "toc-indicator.csv",
       "url": "https://rplumber.ilo.org/metadata/toc/indicator/?lang=en&format=.csv",
       "bytes": 2615,
-      "sha256": "a37a1d5d8873c6951cdb21797d054600dd9c108268e7b464fded740cafc485a5"
+      "sha256": "39012943570bfb5227c28063aab904578acb41c61732c1da0325c51ebc74f982"
     },
     {
       "name": "dic-ref_area.csv",
@@ -37,8 +37,8 @@
     {
       "name": "dic-classif1.csv",
       "url": "https://rplumber.ilo.org/metadata/dic/?var=classif1&lang=en&format=.csv",
-      "bytes": 86883,
-      "sha256": "96c35bce59b46dfa88df360b90df9e008fcc0c8ff09e5e05beb9d396860fe91d"
+      "bytes": 86544,
+      "sha256": "3be7f75d396421872b4408415cdaa56fa2af71f8bf6bf5badef250878b8abee1"
     },
     {
       "name": "dic-obs_status.csv",
@@ -49,20 +49,20 @@
     {
       "name": "dataflow-DF_UNE_2EAP_SEX_AGE_RT.xml",
       "url": "https://sdmx.ilo.org/rest/dataflow/ILO/DF_UNE_2EAP_SEX_AGE_RT?detail=full",
-      "bytes": 6824,
-      "sha256": "912b6627506644a2cc8f8a9d5d25b369775747d4645863e7440047fde4a20c2f"
+      "bytes": 6825,
+      "sha256": "0e96c6e318fa279976b28f351aefbad82dffe9846bd5fd664432fc2777f8599a"
     },
     {
       "name": "dataflow-DF_EAP_2WAP_SEX_AGE_RT.xml",
       "url": "https://sdmx.ilo.org/rest/dataflow/ILO/DF_EAP_2WAP_SEX_AGE_RT?detail=full",
-      "bytes": 5465,
-      "sha256": "d82dfdca3bf349d17d52fd2e4fc444ff000a6382b9d827ad4594e98eafae3e07"
+      "bytes": 5466,
+      "sha256": "67771bc878ec706a766205084cbea9e590358347f29ae13e3ba6e09b6cc4a434"
     },
     {
       "name": "ilo-rights-and-permissions.html",
       "url": "https://www.ilo.org/rights-and-permissions",
       "bytes": 45666,
-      "sha256": "3f1205516cdbaf24fe39f27d7a1b02cdf9a21fd91b4e55d5b1d31cee6ad0a365"
+      "sha256": "391b9c558ca25f392d55f52cddb20ad9b52da593671ac7798d94fe0c5ce16c56"
     }
   ]
 }
