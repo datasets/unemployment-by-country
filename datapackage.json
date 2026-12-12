@@ -1,7 +1,7 @@
 {
   "name": "unemployment-by-country",
-  "title": "Unemployment Rate by Country",
-  "description": "How many people are out of work in almost every country, by sex and for young people, and how many are in the labour force, every year since 1991. Worldwide unemployment was 4.9% in 2024; for under-25s it was 12%.",
+  "title": "Unemployment rate by country",
+  "description": "World unemployment fell to about 5% in 2024, its lowest since 1991, but for people aged 15 to 24 it was 12%, more than three times the adult rate. Yearly unemployment and labour-force participation rates for nearly every country since 1991, by sex and age, from the International Labour Organization.",
   "status": "monitored",
   "version": "2025.11.0",
   "keywords": [
@@ -358,8 +358,8 @@
   "views": [
     {
       "name": "youth-vs-adults",
-      "title": "World unemployment: young people and adults, 1991 to 2024",
-      "description": "Worldwide, the unemployment rate for young people (15-24) is more than three times that for adults 25 and over: 12.3% against 3.6% in 2024, up from 10.2% against 3.4% in 1991. The pandemic pushed the youth rate to 15.4% in 2020.",
+      "title": "Young people are more than three times as likely as adults to be out of work",
+      "description": "World unemployment rate for people aged 15 to 24 and for adults 25 and over. The pandemic pushed the youth rate to 15% in 2020.",
       "resourceName": "unemployment-rate",
       "specType": "plot",
       "spec": {
@@ -470,8 +470,8 @@
             "staticData": [
               {
                 "year": 2020,
-                "v": 15.4,
-                "label": "2020: 15.4%"
+                "v": 15.3,
+                "label": "2020: 15%"
               }
             ],
             "x": "year",
@@ -486,8 +486,8 @@
             "staticData": [
               {
                 "year": 2024,
-                "v": 12.3,
-                "label": "Aged 15-24: 12.3%"
+                "v": 12.4,
+                "label": "Aged 15-24: 12%"
               }
             ],
             "x": "year",
@@ -502,8 +502,8 @@
             "staticData": [
               {
                 "year": 2024,
-                "v": 3.6,
-                "label": "Aged 25+: 3.6%"
+                "v": 3.7,
+                "label": "Aged 25+: 3.7%"
               }
             ],
             "x": "year",
@@ -518,8 +518,8 @@
     },
     {
       "name": "participation-by-sex",
-      "title": "World labour force participation: women and men, 1991 to 2024",
-      "description": "Worldwide, 48.9% of women of working age are in the labour force, against 73.1% of men: a gap of 24 points, down from 29 in 1991. Participation fell for both sexes, men's by about 7 points and women's by 2, and the pandemic took both down in 2020.",
+      "title": "Half of women are in the labour force, against three in four men",
+      "description": "Share of people aged 15 and over who are working or looking for work, worldwide. The gap has narrowed from 28 points in 1991 to 24, mostly because fewer men take part.",
       "resourceName": "labour-force-participation-rate",
       "specType": "plot",
       "spec": {
@@ -604,8 +604,8 @@
             "staticData": [
               {
                 "year": 1991,
-                "v": 79.9,
-                "label": "Men 1991: 79.9%"
+                "v": 79.5,
+                "label": "Men 1991: 79%"
               }
             ],
             "x": "year",
@@ -620,8 +620,8 @@
             "staticData": [
               {
                 "year": 2024,
-                "v": 73.1,
-                "label": "Men 2024: 73.1%"
+                "v": 73.3,
+                "label": "Men 2024: 73%"
               }
             ],
             "x": "year",
@@ -636,8 +636,8 @@
             "staticData": [
               {
                 "year": 1991,
-                "v": 51.2,
-                "label": "Women 1991: 51.2%"
+                "v": 51.1,
+                "label": "Women 1991: 51%"
               }
             ],
             "x": "year",
@@ -652,8 +652,8 @@
             "staticData": [
               {
                 "year": 2024,
-                "v": 48.9,
-                "label": "Women 2024: 48.9%"
+                "v": 49.0,
+                "label": "Women 2024: 49%"
               }
             ],
             "x": "year",
