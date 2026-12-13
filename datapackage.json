@@ -1,9 +1,9 @@
 {
   "name": "unemployment-by-country",
   "title": "Unemployment rate by country",
-  "description": "World unemployment fell to about 5% in 2024, its lowest since 1991, but for people aged 15 to 24 it was 12%, more than three times the adult rate. Yearly unemployment and labour-force participation rates for nearly every country since 1991, by sex and age, from the International Labour Organization.",
+  "description": "World unemployment was about 5% in 2025, close to its lowest since 1991, but for people aged 15 to 24 it was nearly 13%, about three and a half times the adult rate. Yearly unemployment and labour-force participation rates for nearly every country since 1991, by sex and age, from the International Labour Organization.",
   "status": "monitored",
-  "version": "2025.11.0",
+  "version": "2026.11.0",
   "keywords": [
     "unemployment rate by country",
     "youth unemployment",
@@ -18,17 +18,17 @@
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "ILO Rights and permissions, Data: \"As of 3 May 2023, databases and datasets together with the accompanying referential metadata are covered by the Creative Commons CC BY 4.0 licence.\" (Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/). Attribution: International Labour Organization, ILO Modelled Estimates (ILOEST), Nov. 2025 edition, ILOSTAT.",
+      "title": "ILO Rights and permissions, Data: \"As of 3 May 2023, databases and datasets together with the accompanying referential metadata are covered by the Creative Commons CC BY 4.0 licence.\" (Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/). Attribution: International Labour Organization, ILO Modelled Estimates (ILOEST), Nov. 2026 edition, ILOSTAT.",
       "path": "https://www.ilo.org/rights-and-permissions"
     }
   ],
   "sources": [
     {
-      "title": "ILOSTAT bulk download: Unemployment rate by sex and age -- ILO modelled estimates, Nov. 2025 (%), UNE_2EAP_SEX_AGE_RT_A (CSV)",
+      "title": "ILOSTAT bulk download: Unemployment rate by sex and age -- ILO modelled estimates, Nov. 2026 (%), UNE_2EAP_SEX_AGE_RT_A (CSV)",
       "path": "https://rplumber.ilo.org/data/indicator?id=UNE_2EAP_SEX_AGE_RT_A&format=.csv.gz"
     },
     {
-      "title": "ILOSTAT bulk download: Labour force participation rate by sex and age -- ILO modelled estimates, Nov. 2025 (%), EAP_2WAP_SEX_AGE_RT_A (CSV)",
+      "title": "ILOSTAT bulk download: Labour force participation rate by sex and age -- ILO modelled estimates, Nov. 2026 (%), EAP_2WAP_SEX_AGE_RT_A (CSV)",
       "path": "https://rplumber.ilo.org/data/indicator?id=EAP_2WAP_SEX_AGE_RT_A&format=.csv.gz"
     },
     {
@@ -90,10 +90,10 @@
           {
             "name": "year",
             "type": "integer",
-            "description": "Calendar year. 1991 to 2027; years after 2024 are projections (see basis).",
+            "description": "Calendar year. 1991 to 2029; years after 2025 are projections (see basis).",
             "constraints": {
               "minimum": 1991,
-              "maximum": 2027
+              "maximum": 2029
             }
           },
           {
@@ -132,7 +132,7 @@
           {
             "name": "basis",
             "type": "string",
-            "description": "observed: ILO flags the value R (real value, from national survey data); estimate: no ILO flag, so model-based or imputed (ILO does not say which; in the participation table ILO attaches R only to its AGE_AGGREGATE series, which are not published here, so every pre-2025 value there reads estimate); projection: after 2024, the last year with any R flag in the source (our inference, not an ILO label).",
+            "description": "observed: ILO flags the value R (real value, from national survey data); estimate: no ILO flag, so model-based or imputed (ILO does not say which; in the participation table ILO attaches R only to its AGE_AGGREGATE series, which are not published here, so every value to 2025 there reads estimate); projection: after 2025, the last year with an R flag on the unemployment series published here (our inference, not an ILO label).",
             "constraints": {
               "enum": [
                 "observed",
@@ -186,10 +186,10 @@
           {
             "name": "year",
             "type": "integer",
-            "description": "Calendar year. 1991 to 2027; years after 2024 are projections (see basis).",
+            "description": "Calendar year. 1991 to 2029; years after 2025 are projections (see basis).",
             "constraints": {
               "minimum": 1991,
-              "maximum": 2027
+              "maximum": 2029
             }
           },
           {
@@ -229,7 +229,7 @@
           {
             "name": "basis",
             "type": "string",
-            "description": "observed: ILO flags the value R (real value, from national survey data); estimate: no ILO flag, so model-based or imputed (ILO does not say which; in the participation table ILO attaches R only to its AGE_AGGREGATE series, which are not published here, so every pre-2025 value there reads estimate); projection: after 2024, the last year with any R flag in the source (our inference, not an ILO label).",
+            "description": "observed: ILO flags the value R (real value, from national survey data); estimate: no ILO flag, so model-based or imputed (ILO does not say which; in the participation table ILO attaches R only to its AGE_AGGREGATE series, which are not published here, so every value to 2025 there reads estimate); projection: after 2025, the last year with an R flag on the unemployment series published here (our inference, not an ILO label).",
             "constraints": {
               "enum": [
                 "observed",
@@ -250,7 +250,7 @@
     {
       "path": "data/latest.csv",
       "name": "latest",
-      "title": "Latest year with national data (2024) by area, one row each",
+      "title": "Latest year with national data (2025) by area, one row each",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -283,7 +283,7 @@
           {
             "name": "year",
             "type": "integer",
-            "description": "2024, the last year in which ILO flags any national observation. Areas with no 2024 estimate (Lebanon, the occupied Palestinian territory, Sudan, South Sudan, Ukraine and aggregates containing none) have no row."
+            "description": "2025, the last year in which ILO flags any national observation on the unemployment series. Areas with no 2025 estimate (Afghanistan, Lebanon, the occupied Palestinian territory, South Sudan, Sudan, Syria and Ukraine) have no row."
           },
           {
             "name": "unemployment_total_pct",
@@ -358,7 +358,7 @@
   "views": [
     {
       "name": "youth-vs-adults",
-      "title": "Young people are more than three times as likely as adults to be out of work",
+      "title": "Youth unemployment is three and a half times the adult rate",
       "description": "World unemployment rate for people aged 15 to 24 and for adults 25 and over. The pandemic pushed the youth rate to 15% in 2020.",
       "resourceName": "unemployment-rate",
       "specType": "plot",
@@ -410,7 +410,7 @@
               },
               {
                 "field": "year",
-                "lte": 2024
+                "lte": 2025
               }
             ],
             "tip": false
@@ -435,7 +435,7 @@
               },
               {
                 "field": "year",
-                "lte": 2024
+                "lte": 2025
               }
             ],
             "sort": "year"
@@ -460,7 +460,7 @@
               },
               {
                 "field": "year",
-                "lte": 2024
+                "lte": 2025
               }
             ],
             "sort": "year"
@@ -485,9 +485,9 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2024,
-                "v": 12.4,
-                "label": "Aged 15-24: 12%"
+                "year": 2025,
+                "v": 12.7,
+                "label": "Aged 15-24: 13%"
               }
             ],
             "x": "year",
@@ -501,7 +501,7 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2024,
+                "year": 2025,
                 "v": 3.7,
                 "label": "Aged 25+: 3.7%"
               }
@@ -569,7 +569,7 @@
               },
               {
                 "field": "year",
-                "lte": 2024
+                "lte": 2025
               }
             ],
             "sort": "year"
@@ -594,7 +594,7 @@
               },
               {
                 "field": "year",
-                "lte": 2024
+                "lte": 2025
               }
             ],
             "sort": "year"
@@ -619,9 +619,9 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2024,
-                "v": 73.3,
-                "label": "Men 2024: 73%"
+                "year": 2025,
+                "v": 73.0,
+                "label": "Men 2025: 73%"
               }
             ],
             "x": "year",
@@ -651,9 +651,9 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2024,
+                "year": 2025,
                 "v": 49.0,
-                "label": "Women 2024: 49%"
+                "label": "Women 2025: 49%"
               }
             ],
             "x": "year",
