@@ -409,8 +409,8 @@
                 "eq": "15-24"
               },
               {
-                "field": "year",
-                "lte": 2025
+                "field": "basis",
+                "eq": "estimate"
               }
             ],
             "tip": false
@@ -434,8 +434,8 @@
                 "eq": "25+"
               },
               {
-                "field": "year",
-                "lte": 2025
+                "field": "basis",
+                "eq": "estimate"
               }
             ],
             "sort": "year"
@@ -459,8 +459,8 @@
                 "eq": "15-24"
               },
               {
-                "field": "year",
-                "lte": 2025
+                "field": "basis",
+                "eq": "estimate"
               }
             ],
             "sort": "year"
@@ -568,8 +568,8 @@
                 "eq": "15+"
               },
               {
-                "field": "year",
-                "lte": 2025
+                "field": "basis",
+                "eq": "estimate"
               }
             ],
             "sort": "year"
@@ -593,8 +593,8 @@
                 "eq": "15+"
               },
               {
-                "field": "year",
-                "lte": 2025
+                "field": "basis",
+                "eq": "estimate"
               }
             ],
             "sort": "year"
